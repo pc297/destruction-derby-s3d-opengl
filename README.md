@@ -55,7 +55,7 @@ Strict checking is the default. F5 cycles strict → C4 (revalidate after four f
 
 F5 now cycles strict → C4 → C8 → L4 → L8 → strict. C4/C8 retain the 0.2.52 128x128 limit; L4/L8 extend it to textures with both dimensions <=256. All reuse still requires three unchanged full checks, and skipped reads never extend the validation deadline. Larger textures (including 512x384), separate live SYSTEM surfaces and active raw captures are not throttled. Potential stale content remains an experimental tradeoff: changes may be detected up to 3 or 7 frames late. L8 is the startup default and is the recommended mode for this release. Press F5 to cycle through strict → C4 → C8 → L4 → L8 → strict. The FPS overlay shows C4/C8/L4/L8. F6–F12 and the remaining renderer are unchanged. PROF53 additionally separates direct read time and counts into three size buckets (both dimensions <=128, <=256 excluding the first bucket, and all others). Compare the same replay at the same resolution, F9 on, F12 on, DxWnd logging off, F10/F11 unchanged (off initially). Compiled; runtime testing required.
 
-## 0.2.53 — Cross-hardware compatibility update
+## 0.2.58 — Cross-hardware compatibility update
 
 This release addresses texture corruption experienced on certain graphics cards and system configurations.
 
