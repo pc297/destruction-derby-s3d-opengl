@@ -76,3 +76,17 @@ Recommended setup:
 - Cache mode: **L8**
 
 This archive contains only the wrapper, source and setup utility. The optional high-FPS game-engine experiments remain separate.
+
+**Acknowledgements**
+
+**Leikareipa** — for the pioneering S3d2SW software wrapper and earlier work on S3D compatibility.
+
+**gho and the DxWnd contributors** — for their extensive Windows compatibility work.
+
+**vetz** — for the original Diamond hardware-check removal patch.
+
+**The Vogons and DxWnd communities** — for preserving and documenting early hardware-accelerated PC games.
+
+**Reflections Interactive, Psygnosis and S3 Graphics** — for the original game and graphics technology.
+
+This project builds upon earlier community research, introducing an OpenGL rendering backend, high-resolution rendering, texture caching and optional high-frame-rate engine patches
