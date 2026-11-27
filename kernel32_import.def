@@ -1,0 +1,11 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+  _LoadLibraryA@4 = LoadLibraryA
+  _GetProcAddress@8 = GetProcAddress
+  _FreeLibrary@4 = FreeLibrary
+  _GetModuleHandleA@4 = GetModuleHandleA
+  _OutputDebugStringA@4 = OutputDebugStringA
+  _CreateFileA@28 = CreateFileA
+  _WriteFile@20 = WriteFile
+  _CloseHandle@4 = CloseHandle
+  _ReadProcessMemory@20 = ReadProcessMemory

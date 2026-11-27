@@ -1,0 +1,11 @@
+LIBRARY s3dtkw.dll
+EXPORTS
+    S3DTK_InitLib
+    S3DTK_CreateRenderer
+    S3DTK_DestroyRenderer
+    S3DTK_ExitLib
+    S3DTK_LinearToPhysical
+    S3DTK_PhysicalToLinear
+    S3DTK_EnterCritical
+    S3DTK_ReleaseCritical
+    S3DTK_GetLastError
