@@ -1,4 +1,4 @@
-# Destruction Derby S3D → OpenGL Final 0.2.58 — L8 default release
+# Destruction Derby S3D → OpenGL 0.2.66
 
 ![Destruction Derby running with 0.2.66](https://github.com/pc297/destruction-derby-s3d-opengl/blob/a51ae911938d0e5ba54619c0b713288cafb50078/github_screenshot.png)
 
@@ -74,6 +74,10 @@ _Installation_
 Replace the existing s3dtkw.dll with the updated library. Existing DxWnd configurations can be retained.
 Please report any remaining graphical or performance issues, including your GPU model and relevant logs.
 Thanks to everyone who tested the previous release and provided feedback!
+
+## 0.2.58 — Cross-hardware compatibility update
+
+Major graphic enhancements, i.e. OpenGL rendering of the ground textures, increased barrier LOD to match the PS1 version, and 4x MSAA
 
 ## Final release note
 
