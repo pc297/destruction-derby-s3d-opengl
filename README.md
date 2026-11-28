@@ -1,6 +1,6 @@
 # Destruction Derby S3D → OpenGL Final 0.2.58 — L8 default release
 
-![Destruction Derby running with 0.2.66](github_screenshot.png?v=2)
+![Destruction Derby running with 0.2.66](https://github.com/pc297/destruction-derby-s3d-opengl/blob/a51ae911938d0e5ba54619c0b713288cafb50078/github_screenshot.png)
 
 Optional high-FPS race and replay patch sources: [experimental_patches](experimental_patches/). No original or modified game executable is supplied.
 
