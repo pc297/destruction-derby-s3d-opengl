@@ -1,6 +1,25 @@
-# Destruction Derby S3D → OpenGL 0.2.66
+# 0.2.68 — Texture acquisition performance
 
-![Destruction Derby running with 0.2.66](https://github.com/pc297/destruction-derby-s3d-opengl/blob/a51ae911938d0e5ba54619c0b713288cafb50078/github_screenshot.png)
+![Destruction Derby running with 0.2.68](https://github.com/pc297/destruction-derby-s3d-opengl/blob/a51ae911938d0e5ba54619c0b713288cafb50078/github_screenshot.png)
+
+Successfully tested for texture recovery on Windows 11 / Vega 8. This build retains the surface recovery, GPU terrain with software validation/fallback, extended LOD and MSAA unchanged.
+
+## Install and play
+
+Replace only s3dtkw.dll. Keep the existing working DxWnd profile. Remove the optional s3d_trace.txt and s3d_capture.txt files and disable DxWnd trace/debug logging for normal play. F12 remains off by default. No diagnostic files are required. F9 optionally displays FPS.
+
+## Changes
+
+* F11 guarded padded bulk reads enabled by default. Read the bounded span of a locked texture once, then repack visible rows with the reported pitch; fall back to the original row reads if the span is not eligible or the read fails. No change to texel interpretation.
+* F5 Smart cache default: after three unchanged comparisons, reuse tracked textures up to 256x256 for 32–63 frames (staggered by original surface address). All eight original AYAPI Lock sites plus five verified Blt destination sites are monitored; any successful game-side Lock is treated as a possible write. Binding changes and mapping evictions also invalidate the cached variants. Wrapper-owned texture reads do not invalidate the cache. Larger textures keep the original policy, and untracked textures or unverified hooks use the L8 interval. A periodic read is still necessary because not every possible write is observable. F5 cycles Smart -> Strict -> C4 -> C8 -> L4 -> L8 -> Smart. Strict is the immediate fallback if stale pixels are noticed.
+* Surface allocation recovery unchanged from M2.67. Both ground paths remain active; this build addresses texture acquisition first, not the software terrain rasterizer.
+
+Compiled with the same Win32 x86 toolchain; runtime performance and image correctness still need Windows testing. Restore the M2.67 DLL to revert.
+
+---
+
+
+# Destruction Derby S3D → OpenGL 0.2.66
 
 Optional high-FPS race and replay patch sources: [experimental_patches](experimental_patches/). No original or modified game executable is supplied.
 
